@@ -1,0 +1,4 @@
+interface:
+  display_name: "DramaTalk 商城展示图"
+  short_description: "按七种类别制作商城展示图，壁纸双图配套输出，优先保留清晰原图"
+  default_prompt: "请用 $dramatalk-preview 按指定类别处理上传的素材，先检查画质，再输出并核对成品。"
