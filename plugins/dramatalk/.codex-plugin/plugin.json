@@ -1,0 +1,21 @@
+{
+  "name": "dramatalk",
+  "version": "1.0.0",
+  "description": "DramaTalk 商城展示图制作与检查。支持壁纸双图、座驾、气泡、资料卡、麦位框、铭牌和礼物。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "DramaTalk 商城展示图",
+    "shortDescription": "上传素材，输入 W、E、B、C、M、N 或 G。清晰原图直接排版，壁纸一次输出两张。",
+    "longDescription": "DramaTalk 商城展示图制作与检查。支持壁纸双图、座驾、气泡、资料卡、麦位框、铭牌和礼物。",
+    "developerName": "waynelynn07",
+    "category": "Design",
+    "brandColor": "#DA467B",
+    "defaultPrompt": [
+      "W 制作壁纸活动图和商店图",
+      "E 批量制作座驾展示图",
+      "G 制作透明礼物展示图"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
